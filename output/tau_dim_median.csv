@@ -1,0 +1,4 @@
+channel,direction,tau,dim,tau_fixed,dim_fixed
+X6,AP,16.0,5.0,16,5
+Y6,ML,15.5,5.0,16,5
+Z6,VT,11.5,5.0,12,5
