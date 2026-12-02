@@ -3,6 +3,8 @@ Effects of lateral trunk lean and foot progression angle modifications on local 
 Hyeonsu Oh, MS, Seungryong Lee, MS, Sangsoo Park, PhD*
 Department of Sports Convergence, Korea University, 30019 Sejong-city, South Korea
 
+DOI: [10.5281/zenodo.24748977](https://doi.org/10.5281/zenodo.24748977)
+
 
 ## Data
 
